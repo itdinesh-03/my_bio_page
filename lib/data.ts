@@ -22,8 +22,8 @@ export const skills: Record<string, string[]> = {
 };
 
 export const work = [
-  "Architected 12+ microservices with 100+ REST API endpoints for a multi-vendor e-commerce platform used by thousands of users.",
-  "Cut image processing time by 70% with queue-based async jobs using Bull Queue.",
+  "Built and maintained E-Commerce , a multi-vendor print-on-demand platform with Node services (admin, vendor, customer, schedule, queues, image processing) and 100+ REST endpoints.",
+  "Moved campaign and image work to Bull + Redis and a dedicated Sharp/S3 processing service for mockups and print files.",
   "Integrated 5+ payment gateways: Stripe, PayPal, Razorpay, Mollie, CCAvenue.",
   "Built COSMA, an aircraft fleet management system with real-time dashboards, work orders and RBAC.",
   "Led Angular (v16–20) apps with PWA and SSR, improving SEO and UX.",
@@ -48,25 +48,26 @@ export const projects: Project[] = [
   {
     name: "E-Commerce",
     slug: "ecommerce",
-    tag: "Multi-vendor E-Commerce",
+    tag: "Multi-vendor Print-on-Demand",
     stack: [
       "Angular",
       "Node.js",
       "MongoDB",
       "MySQL",
       "Redis",
+      "Bull",
       "Elasticsearch",
       "AWS S3",
     ],
     points: [
-      "12+ microservices, 100+ REST APIs",
-      "Cut image processing time by 70% with Bull Queue",
-      "PWA + SSR, real-time notifications, admin/vendor dashboards",
+      "Multi-vendor print-on-demand with admin, vendor, and customer APIs plus Angular (and Next.js designer) frontends",
+      "Async image/mockup pipeline with Bull + Redis and a dedicated Sharp/S3 processing service",
+      "Storefront with PWA/SSR (Ophella); Stripe, PayPal, Razorpay, Mollie, and CCAvenue",
     ],
     summary:
-      "A multi-vendor marketplace built as a set of microservices — catalog, orders, payments, media, and notifications — with Angular storefronts and admin dashboards.",
+      "E-Commerce is a multi-vendor print-on-demand marketplace: Angular admin/vendor portals and storefronts, Express APIs on MySQL/MongoDB, Redis/Bull job queues, and a dedicated Node image-processing service for mockups and print files.",
     outcome:
-      "Shipped 12+ services and 100+ REST endpoints; async image pipeline cut processing time by ~70%.",
+      "Delivered a multi-app commerce platform with 100+ REST endpoints across customer/admin/vendor services and an async queue-based image pipeline for campaign mockups and print files.",
   },
   {
     name: "MindBank AI",

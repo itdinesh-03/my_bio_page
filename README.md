@@ -8,8 +8,8 @@ Full-stack developer specializing in enterprise e-commerce platforms and fleet m
 
 **Highlights**
 
-- Architected 12+ microservices with 100+ REST APIs for multi-vendor e-commerce
-- Reduced image processing time by 70% with Bull Queue
+- Built E-Commerce — multi-vendor print-on-demand with Node services and 100+ REST APIs
+- Async image/mockup pipeline with Bull + Redis and a dedicated Sharp/S3 processor
 - Integrated payment gateways: Stripe, PayPal, Razorpay, Mollie, CCAvenue
 - Built COSMA — aircraft fleet management with real-time dashboards and RBAC
 - Led Angular (v16–20) apps with PWA and SSR
@@ -44,17 +44,17 @@ Full-stack developer specializing in enterprise e-commerce platforms and fleet m
 
 ## Featured Projects
 
-| Project                                      | Stack                                                          | Focus                       |
-| -------------------------------------------- | -------------------------------------------------------------- | --------------------------- |
-| E-Commerce                                   | Angular, Node.js, MongoDB, MySQL, Redis, Elasticsearch, AWS S3 | Multi-vendor e-commerce     |
-| [MindBank AI](https://my.mindbank.ai/)       | Python, FastAPI, PostgreSQL, OpenAI, ElevenLabs, Tavus, Stripe | AI digital twin platform    |
-| DocChat AI                                   | Angular, FastAPI, LangGraph, PostgreSQL, pgvector, Gemini      | Document Q&A / RAG          |
-| AskNova AI                                   | React, Node.js, LangChain, LangGraph, MCP, Gemini, MongoDB     | Tool-calling chat agent     |
-| AI Data Comparison Agent                     | React, FastAPI, Gemini, PostgreSQL, sentence-transformers      | Document & dataset diff     |
-| COSMA                                        | Angular 19, Node.js, TypeORM, MySQL, Kendo UI                  | Aircraft fleet management   |
-| MissingLink's Middleware                     | Node.js, React, MySQL, Clio, Legalesign                        | Document signing middleware |
-| [Movie Tickets Booking](https://kinobox.si/) | Angular, Bootstrap                                             | Ticket booking UX           |
-| Credit Card Management                       | Angular, Bootstrap                                             | Secure card management      |
+| Project                                      | Stack                                                                | Focus                        |
+| -------------------------------------------- | -------------------------------------------------------------------- | ---------------------------- |
+| E-Commerce                                   | Angular, Node.js, MongoDB, MySQL, Redis, Bull, Elasticsearch, AWS S3 | Multi-vendor print-on-demand |
+| [MindBank AI](https://my.mindbank.ai/)       | Python, FastAPI, PostgreSQL, OpenAI, ElevenLabs, Tavus, Stripe       | AI digital twin platform     |
+| DocChat AI                                   | Angular, FastAPI, LangGraph, PostgreSQL, pgvector, Gemini            | Document Q&A / RAG           |
+| AskNova AI                                   | React, Node.js, LangChain, LangGraph, MCP, Gemini, MongoDB           | Tool-calling chat agent      |
+| AI Data Comparison Agent                     | React, FastAPI, Gemini, PostgreSQL, sentence-transformers            | Document & dataset diff      |
+| COSMA                                        | Angular 19, Node.js, TypeORM, MySQL, Kendo UI                        | Aircraft fleet management    |
+| MissingLink's Middleware                     | Node.js, React, MySQL, Clio, Legalesign                              | Document signing middleware  |
+| [Movie Tickets Booking](https://kinobox.si/) | Angular, Bootstrap                                                   | Ticket booking UX            |
+| Credit Card Management                       | Angular, Bootstrap                                                   | Secure card management       |
 
 ## Skills
 
@@ -118,20 +118,20 @@ Push to `main` deploys **production** via GitHub Actions. Other branches / PRs g
 2. Copy IDs from `.vercel/project.json` (`orgId`, `projectId`).
 3. Create a [Vercel token](https://vercel.com/account/tokens).
 4. Add GitHub repo secrets (`Settings → Secrets and variables → Actions`):
-   | Secret | Value |
-   | ------ | ----- |
-   | `VERCEL_TOKEN` | token from step 3 |
-   | `VERCEL_ORG_ID` | `orgId` from `.vercel/project.json` |
+   | Secret              | Value                                   |
+   | ------------------- | --------------------------------------- |
+   | `VERCEL_TOKEN`      | token from step 3                       |
+   | `VERCEL_ORG_ID`     | `orgId` from `.vercel/project.json`     |
    | `VERCEL_PROJECT_ID` | `projectId` from `.vercel/project.json` |
 
 `vercel.json` disables Vercel’s built-in Git deploys so only Actions deploy (no double builds).
 
 ### Workflows
 
-| File | Trigger | Target |
-| ---- | ------- | ------ |
-| `.github/workflows/deploy-production.yml` | push to `main` | production |
-| `.github/workflows/deploy-preview.yml` | other branches / PRs | preview |
+| File                                      | Trigger              | Target     |
+| ----------------------------------------- | -------------------- | ---------- |
+| `.github/workflows/deploy-production.yml` | push to `main`       | production |
+| `.github/workflows/deploy-preview.yml`    | other branches / PRs | preview    |
 
 ## Contact
 
