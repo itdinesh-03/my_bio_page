@@ -41,7 +41,7 @@ export const SITE_KEYWORDS = [
 ];
 
 /** Square avatar used in UI (~288×288 WebP, retina-ready). */
-export const PROFILE_IMAGE = "/profile.webp";
+export const PROFILE_IMAGE = "/profile-v2.webp";
 /** Open Graph / Twitter share image (1200×630 PNG for broad crawler support). */
 export const OG_IMAGE = "/og-image.png";
 
