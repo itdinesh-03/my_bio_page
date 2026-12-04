@@ -29,19 +29,6 @@ export default function Navbar() {
   const path = usePathname();
   const dark = useSyncExternalStore(subscribeTheme, getThemeIsDark, () => true);
 
-  const printCv = () => {
-    const originalTitle = document.title;
-    document.title = "CV-dinesh-bamaniya";
-    window.addEventListener(
-      "afterprint",
-      () => {
-        document.title = originalTitle;
-      },
-      { once: true },
-    );
-    window.print();
-  };
-
   const toggle = () => {
     const next = dark ? "light" : "dark";
     document.documentElement.dataset.theme = next;
@@ -114,13 +101,13 @@ export default function Navbar() {
             {dark ? "Light" : "Dark"}
           </button>
           {path.startsWith("/cv") ? (
-            <button
-              type="button"
-              onClick={printCv}
+            <a
+              href="/api/resume"
+              download="Dinesh_Bamaniya_Resume.pdf"
               className="btn btn-primary !px-2.5 !py-1.5 text-xs sm:!px-3 sm:text-sm"
             >
-              PDF
-            </button>
+              Download PDF
+            </a>
           ) : (
             <Link
               href="/#contact"

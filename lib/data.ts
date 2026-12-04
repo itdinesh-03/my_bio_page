@@ -22,7 +22,7 @@ export const skills: Record<string, string[]> = {
 };
 
 export const work = [
-  "Built and maintained E-Commerce , a multi-vendor print-on-demand platform with Node services (admin, vendor, customer, schedule, queues, image processing) and 100+ REST endpoints.",
+  "Built and maintained E-Commerce, a multi-vendor print-on-demand platform with Node services (admin, vendor, customer, schedule, queues, image processing) and 100+ REST endpoints.",
   "Moved campaign and image work to Bull + Redis and a dedicated Sharp/S3 processing service for mockups and print files.",
   "Integrated 5+ payment gateways: Stripe, PayPal, Razorpay, Mollie, CCAvenue.",
   "Built COSMA, an aircraft fleet management system with real-time dashboards, work orders and RBAC.",

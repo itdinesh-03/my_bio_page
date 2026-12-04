@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { EMAIL, GITHUB, LINKEDIN } from "@/lib/data";
 
+export const SITE_URL_FALLBACK = "https://dinesh-bamaniya.vercel.app";
+
 /** Canonical site origin — set NEXT_PUBLIC_SITE_URL (or SITE_URL) in production. */
 export function getSiteUrl(): string {
   const fromEnv = (
@@ -14,7 +16,7 @@ export function getSiteUrl(): string {
     process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
   if (vercel) return `https://${vercel.replace(/^https?:\/\//, "")}`;
 
-  return "https://dinesh-bamaniya.vercel.app";
+  return SITE_URL_FALLBACK;
 }
 
 export const SITE_NAME = "Dinesh Bamaniya";
