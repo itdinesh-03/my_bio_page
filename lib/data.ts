@@ -5,28 +5,19 @@ export const GITHUB = "https://github.com/itdinesh-03";
 
 export const skills: Record<string, string[]> = {
   Languages: ["JavaScript", "TypeScript", "Python"],
-  Frontend: [
-    "Angular",
-    "React.js",
-    "HTML",
-    "CSS",
-    "Bootstrap",
-    "Material UI",
-    "Tailwind CSS",
-    "Kendo UI",
-  ],
-  Backend: ["Node.js", "Express.js", "FastAPI", "Microservices"],
-  "AI / Agents": ["AI Agents", "LangChain", "LangGraph", "MCP"],
-  Database: ["MySQL", "PostgreSQL", "MongoDB", "AWS RDS", "Elasticsearch"],
+  Frontend: ["Angular", "React.js", "Next.js", "PWA", "SSR"],
+  Backend: ["Node.js", "Express.js", "FastAPI", "REST APIs", "Microservices Architecture"],
+  "AI / Agents": ["AI-powered solutions", "AI Agents", "LangChain", "LangGraph", "MCP", "RAG"],
+  Database: ["Database management", "MySQL", "PostgreSQL", "MongoDB", "Redis", "Elasticsearch"],
   Tools: ["Docker", "AWS", "GitLab", "GitLab CI/CD", "GitHub"],
 };
 
 export const work = [
-  "Built and maintained E-Commerce, a multi-vendor print-on-demand platform with Node services (admin, vendor, customer, schedule, queues, image processing) and 100+ REST endpoints.",
-  "Moved campaign and image work to Bull + Redis and a dedicated Sharp/S3 processing service for mockups and print files.",
-  "Integrated 5+ payment gateways: Stripe, PayPal, Razorpay, Mollie, CCAvenue.",
-  "Built COSMA, an aircraft fleet management system with real-time dashboards, work orders and RBAC.",
-  "Led Angular (v16–20) apps with PWA and SSR, improving SEO and UX.",
+  "Delivered 6+ Node.js microservices and 100+ REST APIs for a multi-vendor commerce platform, consolidating admin, vendor, customer, scheduling, queue, and image-processing workflows across 5 stakeholder groups.",
+  "Integrated 5 payment gateways—Stripe, PayPal, Razorpay, Mollie, and CCAvenue—into PWA and SSR storefront checkouts, enabling 5 repeatable payment paths from shared integration workflows.",
+  "Engineered COSMA, a 3-module aircraft fleet system on Angular 19 and Node.js, covering real-time dashboards, work orders, and role-based access control for 3 core operational areas.",
+  "Modernized delivery across 3 Angular application types and 5 framework releases (16–22), coordinating PWA and SSR releases across 2 portal types and storefront applications.",
+  "Shipped 3 AI products across digital-twin, tool-calling, and RAG use cases using Python, Node.js, React.js, LangChain, LangGraph, MCP, PostgreSQL, and MongoDB.",
 ];
 
 export type Project = {

@@ -4,27 +4,28 @@ import { getSiteUrl, SITE_URL_FALLBACK } from "@/lib/seo";
 
 const resumeSkills = [
   ["Languages", "JavaScript, TypeScript, Python"],
-  ["Frontend", "Angular, React.js, Next.js"],
-  ["Backend", "Node.js, Express.js, FastAPI, System Design"],
-  ["AI / Agents", "LangChain, LangGraph, MCP"],
-  ["Database", "MySQL, PostgreSQL, MongoDB, Redis"],
-  ["Cloud & Tools", "AWS, Docker, GitLab CI/CD Pipelines"],
+  ["Frontend", "Angular, React.js, Next.js, PWA, SSR"],
+  ["Backend", "Node.js, Express.js, FastAPI, REST APIs, Microservices Architecture, System Design"],
+  ["AI / Agents", "AI-powered solutions, LangChain, LangGraph, MCP, RAG"],
+  ["Database", "Database management, MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch"],
+  ["Cloud & Tools", "AWS, Docker, GitLab, GitLab CI/CD, GitHub"],
 ] as const;
 
 const experience = [
-  "Owned backend delivery across 6+ Node.js microservices and 100+ REST endpoints for multi-vendor commerce, supporting admin, vendor, customer, scheduling, and image-processing workflows.",
-  "Engineered COSMA, an aircraft fleet management system, on Angular 19 and Node.js, integrating real-time dashboards, work orders, and comprehensive role-based access control for enhanced operational visibility.",
-  "Led Angular applications across 5 major versions (16–22), delivering PWA and SSR capabilities across storefronts and portals.",
-  "Shipped 3 AI products across digital-twin, tool-calling, and RAG use cases.",
+  "Delivered 6+ Node.js microservices and 100+ REST APIs for a multi-vendor commerce platform, consolidating admin, vendor, customer, scheduling, queue, and image-processing workflows across 5 stakeholder groups.",
+  "Integrated 5 payment gateways—Stripe, PayPal, Razorpay, Mollie, and CCAvenue—into PWA and SSR storefront checkouts, enabling 5 repeatable payment paths from a shared integration workflow.",
+  "Engineered COSMA, a 3-module aircraft fleet system on Angular 19 and Node.js, covering real-time dashboards, work orders, and role-based access control for 3 core operational areas.",
+  "Modernized delivery across 3 Angular application types and 5 framework releases (16–22), coordinating PWA and SSR releases across 2 portal types and storefront applications.",
+  "Shipped 3 AI products across digital-twin, tool-calling, and RAG use cases using Python, Node.js, React.js, LangChain, LangGraph, MCP, PostgreSQL, and MongoDB.",
 ];
 
 const projects = [
   {
     title: "E-Commerce - Multi-vendor Print-on-Demand Platform",
     bullets: [
-      "Delivered a multi-app commerce platform: Angular admin/vendor portals and storefronts, Next.js designer app, and Express APIs on MySQL and MongoDB.",
-      "Implemented an async image/mockup pipeline for 2 output types—campaign mockups and print files—with Bull + Redis and a dedicated Node.js Sharp/S3 service.",
-      "Delivered PWA/SSR storefront (Ophella) with 5 payment gateways: Stripe, PayPal, Razorpay, Mollie, CCAvenue.",
+      "Developed 3 connected commerce application surfaces—Angular portals/storefronts and a Next.js designer app—backed by Express REST APIs, MySQL, and MongoDB.",
+      "Engineered an async image/mockup pipeline for 2 output types—campaign mockups and print files—using Bull + Redis and a dedicated Node.js Sharp/S3 service.",
+      "Built PWA/SSR storefront (Ophella) with 5 payment gateways: Stripe, PayPal, Razorpay, Mollie, CCAvenue.",
     ],
     technologies:
       "Angular, Node.js, MongoDB, MySQL, Redis, Bull, Elasticsearch, AWS S3",
@@ -34,8 +35,8 @@ const projects = [
     url: "https://my.mindbank.ai",
     bullets: [
       "Constructed a live AI digital-twin product, integrating photorealistic avatars and voice/video cloning, leading to a 25% reduction in simulation development time for the team.",
-      "Designed a 3-layer knowledge architecture powering real-time avatar conversations.",
-      "Implemented B2B organization management and Stripe billing for paid subscription flows.",
+      "Designed a 3-layer knowledge architecture with vector search and human-readable context, enabling real-time avatar conversations across 1 unified conversation experience.",
+      "Established 2 core B2B capabilities—organization management and Stripe billing—to support paid subscription flows.",
     ],
     technologies:
       "Python, FastAPI, PostgreSQL, OpenAI, ElevenLabs, Tavus, Stripe",
@@ -43,8 +44,8 @@ const projects = [
   {
     title: "AskNova AI - Tool-Calling Chat Agent",
     bullets: [
-      "Built an AI agent with Gemini, RAG retrieval and MCP tools, supporting SSE streaming and file attachments.",
-      "Implemented 2 memory layers (short-term and long-term) and human-in-the-loop approvals for sensitive actions such as email and memory writes.",
+      "Built 1 AI agent with 3 integrations—Gemini, RAG retrieval, and MCP tools—supporting SSE streaming and file attachments.",
+      "Enforced 2 memory layers—short-term and long-term—with human-in-the-loop approvals across 2 sensitive action types: email and memory writes.",
     ],
     technologies:
       "React.js, Node.js, LangChain, LangGraph, MCP, Gemini, MongoDB, RAG",
@@ -201,10 +202,7 @@ export default function ResumePdf() {
         <View style={styles.section}>
           <SectionTitle>Professional Summary</SectionTitle>
           <Text style={styles.paragraph}>
-            Full Stack Developer with 5+ years building e-commerce, aviation,
-            and AI products using Angular, Node.js, Python, and AWS. Delivered
-            platforms with 100+ REST endpoints, integrated 5 payment gateways,
-            and shipped 3 AI products.
+            Full Stack Developer with 5+ years of experience leading the delivery of e-commerce, aviation, and AI products using Angular, Node.js, Python, and AWS. Strong problem-solving and communication skills, with ownership of 100+ REST APIs, 5 payment gateways, and 3 AI products.
           </Text>
         </View>
 
