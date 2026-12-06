@@ -3,52 +3,94 @@ import { EMAIL, GITHUB, LINKEDIN, PHONE } from "@/lib/data";
 import { getSiteUrl, SITE_URL_FALLBACK } from "@/lib/seo";
 
 const resumeSkills = [
-  ["Languages", "JavaScript, TypeScript, Python"],
-  ["Frontend", "Angular, React.js, Next.js, PWA, SSR"],
-  ["Backend", "Node.js, Express.js, FastAPI, REST APIs, Microservices Architecture, System Design"],
-  ["AI / Agents", "AI-powered solutions, LangChain, LangGraph, MCP, RAG"],
-  ["Database", "Database management, MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch"],
-  ["Cloud & Tools", "AWS, Docker, GitLab, GitLab CI/CD, GitHub"],
+  ["Programming Languages", "JavaScript, TypeScript, Python"],
+  [
+    "Frontend Development",
+    "Angular, React.js, Next.js, Progressive Web Applications (PWA), Server-Side Rendering (SSR), HTML5, CSS3",
+  ],
+  [
+    "Backend Development",
+    "Node.js, Express.js, FastAPI, RESTful APIs, Microservices Architecture, System Design",
+  ],
+  [
+    "AI & Generative AI",
+    "Generative AI, AI Agents, LangChain, LangGraph, Model Context Protocol (MCP), Retrieval-Augmented Generation (RAG), OpenAI, Google Gemini",
+  ],
+  [
+    "Databases & Search",
+    "MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch, Database Management, Vector Search",
+  ],
+  [
+    "Cloud & DevOps",
+    "AWS, Amazon S3, Docker, GitLab, GitLab CI/CD, GitHub, CI/CD Pipelines",
+  ],
+  [
+    "Architecture & Integrations",
+    "Third-Party API Integration, Payment Gateway Integration, Asynchronous Processing, Background Job Processing",
+  ],
+  ["Payment Technologies", "Stripe, PayPal, Razorpay and Mollie"],
 ] as const;
 
 const experience = [
-  "Delivered 6+ Node.js microservices and 100+ REST APIs for a multi-vendor commerce platform, consolidating admin, vendor, customer, scheduling, queue, and image-processing workflows across 5 stakeholder groups.",
-  "Integrated 5 payment gateways—Stripe, PayPal, Razorpay, Mollie, and CCAvenue—into PWA and SSR storefront checkouts, enabling 5 repeatable payment paths from a shared integration workflow.",
-  "Engineered COSMA, a 3-module aircraft fleet system on Angular 19 and Node.js, covering real-time dashboards, work orders, and role-based access control for 3 core operational areas.",
-  "Modernized delivery across 3 Angular application types and 5 framework releases (16–22), coordinating PWA and SSR releases across 2 portal types and storefront applications.",
-  "Shipped 3 AI products across digital-twin, tool-calling, and RAG use cases using Python, Node.js, React.js, LangChain, LangGraph, MCP, PostgreSQL, and MongoDB.",
+  "Developed and delivered 6+ Node.js microservices and 100+ RESTful APIs for a multi-vendor e-commerce platform, integrating admin, vendor, customer, scheduling, background job processing, and image-processing workflows across 5 stakeholder groups.",
+
+  "Connected 4 third-party payment gateways—Stripe, PayPal, Razorpay, and Mollie—to Progressive Web Application (PWA) and Server-Side Rendering (SSR) storefronts, enabling reusable payment workflows and secure checkout processes.",
+
+  "Designed and delivered COSMA, an aircraft fleet management system comprising 3 core modules using Angular 19 and Node.js, delivering real-time operational dashboards, work order management, and Role-Based Access Control (RBAC).",
+
+  "Led Angular application modernization across 3 application types, upgrading and maintaining applications across Angular versions 16–22 while coordinating PWA, Server-Side Rendering (SSR), and storefront deployments.",
+
+  "Engineered 3 AI-powered products covering Digital Twin platforms, tool-calling AI agents, and Retrieval-Augmented Generation (RAG) solutions using Python, Node.js, React.js, LangChain, LangGraph, Model Context Protocol (MCP), PostgreSQL, and MongoDB.",
 ];
 
 const projects = [
   {
-    title: "E-Commerce - Multi-vendor Print-on-Demand Platform",
+    title: "MindBank AI – AI-Powered Digital Twin Platform",
     bullets: [
-      "Developed 3 connected commerce application surfaces—Angular portals/storefronts and a Next.js designer app—backed by Express REST APIs, MySQL, and MongoDB.",
-      "Engineered an async image/mockup pipeline for 2 output types—campaign mockups and print files—using Bull + Redis and a dedicated Node.js Sharp/S3 service.",
-      "Built PWA/SSR storefront (Ophella) with 5 payment gateways: Stripe, PayPal, Razorpay, Mollie, CCAvenue.",
+      "Engineered an AI-powered Digital Twin platform integrating 3 AI technologies—OpenAI, ElevenLabs, and Tavus—for photorealistic avatars, voice cloning, and video generation, reducing simulation development time by 25%.",
+
+      "Designed a 3-layer knowledge architecture with vector search and contextual retrieval, enabling real-time AI avatar conversations through 1 unified conversational interface.",
+
+      "Developed two core B2B SaaS capabilities—organization management and Stripe subscription billing—to support recurring payment workflows.",
+
+      "Engineered backend services using Python and FastAPI with PostgreSQL, integrating 3 external AI capabilities for conversational avatar experiences.",
     ],
     technologies:
-      "Angular, Node.js, MongoDB, MySQL, Redis, Bull, Elasticsearch, AWS S3",
+      "Next.js, Python, FastAPI, OpenAI, Generative AI, LLMs, Vector Search, RAG, ElevenLabs, Tavus, Stripe, REST APIs",
   },
   {
-    title: "MindBank AI - AI Digital Twin Platform",
-    url: "https://my.mindbank.ai",
+    title: "E-Commerce – Multi-Vendor Print-on-Demand Platform",
     bullets: [
-      "Constructed a live AI digital-twin product, integrating photorealistic avatars and voice/video cloning, leading to a 25% reduction in simulation development time for the team.",
-      "Designed a 3-layer knowledge architecture with vector search and human-readable context, enabling real-time avatar conversations across 1 unified conversation experience.",
-      "Established 2 core B2B capabilities—organization management and Stripe billing—to support paid subscription flows.",
+      "Designed a multi-vendor e-commerce ecosystem comprising 3 integrated applications: Angular-based admin/vendor portals and storefronts, and a Next.js-based product designer, supported by Node.js, Express.js REST APIs, MySQL, and MongoDB.",
+
+      "Engineered an **asynchronous image processing and mockup generation pipeline** using Bull and Redis, enabling automated generation of campaign mockups and print-ready production files.",
+
+      "Built a dedicated Node.js image processing service using **Sharp and AWS S3** for image transformation, optimization, and scalable cloud storage.",
+
+      "Launched a **Progressive Web Application (PWA) and Server-Side Rendering (SSR)**-enabled storefront (Ophella), improving storefront performance, accessibility, and user experience.",
+
+      "Enabled secure payment processing and flexible checkout experiences through **4 payment gateways**—Stripe, PayPal, Razorpay, and Mollie.",
+
+      "Built scalable backend integrations using RESTful APIs, MongoDB, MySQL, Redis, and Elasticsearch to support e-commerce operations and product search.",
     ],
     technologies:
-      "Python, FastAPI, PostgreSQL, OpenAI, ElevenLabs, Tavus, Stripe",
+      " Angular, Next.js, Node.js, Express.js, REST APIs, MySQL, Sharp, AWS S3, Stripe, PayPal, Razorpay, PWA, SSR",
   },
   {
-    title: "AskNova AI - Tool-Calling Chat Agent",
+    title: "AskNova AI – Tool-Calling AI Agent Platform",
     bullets: [
-      "Built 1 AI agent with 3 integrations—Gemini, RAG retrieval, and MCP tools—supporting SSE streaming and file attachments.",
-      "Enforced 2 memory layers—short-term and long-term—with human-in-the-loop approvals across 2 sensitive action types: email and memory writes.",
+      "Designed 1 AI agent integrating 3 capabilities—Google Gemini, RAG retrieval, and MCP tool calling—for intelligent responses and external tool execution.",
+
+      "Implemented 2 memory layers—short-term conversational memory and long-term persistent memory—to maintain context across AI interactions.",
+
+      "Established 2 Human-in-the-Loop approval workflows for sensitive operations, including email execution and memory writes.",
+
+      "Enabled real-time Server-Sent Events (SSE) streaming and file attachment support for interactive AI conversations and document-based queries using React.js and Node.js.",
+
+      "Automated AI agent orchestration using LangChain and LangGraph to manage multi-step workflows, tool execution, and state management.",
     ],
     technologies:
-      "React.js, Node.js, LangChain, LangGraph, MCP, Gemini, MongoDB, RAG",
+      "React.js, Node.js, LangChain, LangGraph, Model Context Protocol (MCP), Google Gemini, RAG, SSE, AI Agents, Human-in-the-Loop (HITL)",
   },
 ];
 
@@ -151,6 +193,27 @@ const styles = StyleSheet.create({
   },
 });
 
+function BoldText({ text }: { text: string }) {
+  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+
+  return (
+    <>
+      {parts.map((part, index) =>
+        part.startsWith("**") && part.endsWith("**") ? (
+          <Text
+            key={`${index}-${part}`}
+            style={{ fontFamily: "Helvetica-Bold" }}
+          >
+            {part.slice(2, -2)}
+          </Text>
+        ) : (
+          <Text key={`${index}-${part}`}>{part}</Text>
+        ),
+      )}
+    </>
+  );
+}
+
 function SectionTitle({ children }: { children: string }) {
   return <Text style={styles.sectionTitle}>{children}</Text>;
 }
@@ -161,7 +224,9 @@ function BulletList({ items }: { items: readonly string[] }) {
       {items.map((item) => (
         <View style={styles.bulletRow} key={item}>
           <Text style={styles.bullet}>-</Text>
-          <Text style={styles.bulletText}>{item}</Text>
+          <Text style={styles.bulletText}>
+            <BoldText text={item} />
+          </Text>
         </View>
       ))}
     </View>
@@ -202,12 +267,12 @@ export default function ResumePdf() {
         <View style={styles.section}>
           <SectionTitle>Professional Summary</SectionTitle>
           <Text style={styles.paragraph}>
-            Full Stack Developer with 5+ years of experience leading the delivery of e-commerce, aviation, and AI products using Angular, Node.js, Python, and AWS. Strong problem-solving and communication skills, with ownership of 100+ REST APIs, 5 payment gateways, and 3 AI products.
+            <BoldText text="Full Stack Developer with **5+ years of experience** building and delivering scalable web applications across e-commerce, aviation, and Generative AI domains. Skilled in **Angular, React.js, Next.js, Node.js, Express.js, Python, FastAPI, and AWS**, with expertise in microservices architecture, REST API development, database management, and cloud integrations. Delivered **100+ REST APIs, integrated 4 payment gateways, and engineered 3 AI-powered products** using OpenAI, Gemini, LangChain, LangGraph, MCP, and RAG. Focused on optimizing high-performance applications, AI-driven solutions, and reliable backend systems using modern technologies and scalable architectures." />
           </Text>
         </View>
 
         <View style={styles.section}>
-          <SectionTitle>Technical Skills</SectionTitle>
+          <SectionTitle>Skills</SectionTitle>
           {resumeSkills.map(([label, value]) => (
             <View style={styles.skillRow} key={label}>
               <Text style={styles.skillLabel}>{label}:</Text>
@@ -236,9 +301,6 @@ export default function ResumePdf() {
             <View style={styles.project} key={project.title} wrap={false}>
               <View style={styles.row}>
                 <Text style={styles.rowTitle}>{project.title}</Text>
-                {project.url && (
-                  <Text style={styles.date}>URL: {project.url}</Text>
-                )}
               </View>
               <BulletList items={project.bullets} />
               <Text style={styles.technology}>
@@ -250,7 +312,12 @@ export default function ResumePdf() {
             </View>
           ))}
           <Text style={styles.paragraph}>
-            More case studies: {portfolioUrl}/projects
+            <Text style={{ fontFamily: "Helvetica-Bold", color: "#111111" }}>
+              More case studies:
+            </Text>{" "}
+            <Text style={{ fontFamily: "Helvetica-Bold", color: "#1f4e79" }}>
+              {portfolioUrl}/projects
+            </Text>
           </Text>
         </View>
 

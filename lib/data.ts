@@ -167,7 +167,7 @@ export const projects: Project[] = [
     summary:
       "Aircraft fleet management: maintenance, component tracking, compliance, work orders, RBAC, and real-time analytics on Angular + Node.",
     outcome:
-      "Operational dashboards with multi-language support, Excel I/O, and PDF generation for field teams.",
+      "Operational dashboards with multi-language support, Excel import/export, and PDF generation for field teams.",
   },
   {
     name: "MissingLink's Middleware",
