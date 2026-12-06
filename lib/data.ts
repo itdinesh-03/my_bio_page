@@ -51,14 +51,17 @@ export const projects: Project[] = [
       "AWS S3",
     ],
     points: [
-      "Multi-vendor print-on-demand with admin, vendor, and customer APIs plus Angular (and Next.js designer) frontends",
-      "Async image/mockup pipeline with Bull + Redis and a dedicated Sharp/S3 processing service",
-      "Storefront with PWA/SSR (Ophella); Stripe, PayPal, Razorpay, Mollie, and CCAvenue",
+      "Designed a multi-vendor e-commerce ecosystem with Angular admin/vendor portals and storefronts, plus a Next.js product designer, supported by Node.js, Express.js, MySQL, and MongoDB",
+      "Engineered an asynchronous image processing and mockup pipeline using Bull and Redis for automated campaign mockups and print-ready production files",
+      "Built a dedicated Node.js image service with Sharp and AWS S3 for image transformation, optimization, and scalable cloud storage",
+      "Launched a PWA and SSR-enabled storefront (Ophella) to improve performance, accessibility, and user experience",
+      "Enabled secure checkout through 4 payment gateways—Stripe, PayPal, Razorpay, and Mollie",
+      "Built scalable REST API integrations with MongoDB, MySQL, Redis, and Elasticsearch for commerce operations and product search",
     ],
     summary:
-      "E-Commerce is a multi-vendor print-on-demand marketplace: Angular admin/vendor portals and storefronts, Express APIs on MySQL/MongoDB, Redis/Bull job queues, and a dedicated Node image-processing service for mockups and print files.",
+      "Designed a multi-vendor e-commerce ecosystem comprising 3 integrated applications: Angular-based admin/vendor portals and storefronts, and a Next.js-based product designer, supported by Node.js, Express.js REST APIs, MySQL, and MongoDB.",
     outcome:
-      "Delivered a multi-app commerce platform with 100+ REST endpoints across customer/admin/vendor services and an async queue-based image pipeline for campaign mockups and print files.",
+      "Delivered scalable commerce operations with REST APIs, Redis/Bull background processing, Sharp-based image transformations, AWS S3 storage, PWA/SSR storefronts, and 4 payment gateways.",
   },
   {
     name: "MindBank AI",
@@ -74,16 +77,15 @@ export const projects: Project[] = [
       "Stripe",
     ],
     points: [
-      "Photorealistic avatars with voice and video cloning",
-      "Real-time conversation with 3-layer knowledge architecture",
-      "B2B org management, Stripe billing, deployed on Railway",
+      "Engineered an AI digital-twin platform integrating OpenAI, ElevenLabs, and Tavus for avatars, voice cloning, and video generation",
+      "Designed a 3-layer knowledge architecture with vector search and contextual retrieval for real-time AI avatar conversations",
+      "Developed organization management and Stripe subscription billing for recurring B2B SaaS workflows",
+      "Built FastAPI backend services with Python and PostgreSQL, integrating 3 external AI capabilities",
     ],
     summary:
-      "An AI digital-twin product: photorealistic avatars, voice/video cloning, and a layered knowledge system for real-time conversations, plus B2B org and Stripe billing.",
+      "An AI-powered Digital Twin platform integrating OpenAI, ElevenLabs, and Tavus for photorealistic avatars, voice cloning, and video generation through a unified conversational interface.",
     outcome:
-      "Live product on Railway with avatar conversations, org management, and paid billing flows.",
-    url: "https://my.mindbank.ai/",
-    note: "Demo may have limited functionality or require authentication.",
+      "Reduced simulation development time by 25% with real-time avatar conversations, vector-based retrieval, organization management, and Stripe subscription billing.",
   },
   {
     name: "DocChat AI",
@@ -123,14 +125,16 @@ export const projects: Project[] = [
       "RAG",
     ],
     points: [
-      "Ask-anything chat with Gemini, RAG retrieval, and MCP tools",
-      "Short-term + long-term memory, SSE streaming, file attachments",
-      "Human-in-the-loop approvals for sensitive actions like email and memory writes",
+      "Designed 1 AI agent integrating Google Gemini, RAG retrieval, and MCP tool calling for intelligent responses and external tool execution",
+      "Implemented 2 memory layers—short-term conversational memory and long-term persistent memory—to maintain context across AI interactions",
+      "Established 2 human-in-the-loop approval workflows for sensitive operations, including email execution and memory writes",
+      "Enabled real-time SSE streaming and file attachment support for interactive AI conversations and document queries",
+      "Automated agent orchestration using LangChain and LangGraph for multi-step workflows, tool execution, and state management",
     ],
     summary:
-      "A tool-calling chat agent with Gemini, RAG, MCP tools, dual memory, file attachments, and human-in-the-loop approvals for sensitive actions.",
+      "A tool-calling AI agent integrating Google Gemini, RAG retrieval, MCP tools, dual memory, SSE streaming, file attachments, and human-in-the-loop approvals.",
     outcome:
-      "Safer agent UX: streaming chat plus gated tools for email and long-term memory writes.",
+      "Enabled safer interactive AI conversations and multi-step tool workflows with contextual memory and gated execution for sensitive actions.",
   },
   {
     name: "AI Data Comparison Agent",

@@ -27,7 +27,7 @@ export default function CV() {
   const siteUrl = getSiteUrl();
   const siteHost = siteUrl.replace(/^https?:\/\//, "");
   const cvProjects = getCvProjects();
-  const summary = `Full-stack developer with ${years}+ years of experience building scalable web applications using Angular, Node.js and microservices. Specialised in enterprise e-commerce and fleet management systems, with growing depth in AI agents, RAG and LLM-powered products. Experienced with multiple databases, cloud services and modern frontend technologies.`;
+  const summary = `Full Stack Developer with ${years}+ years of experience building and delivering scalable web applications across e-commerce, aviation, and Generative AI domains. Skilled in Angular, React.js, Next.js, Node.js, Express.js, Python, FastAPI, and AWS, with expertise in microservices architecture, REST API development, database management, and cloud integrations. Delivered 100+ REST APIs, integrated 4 payment gateways, and engineered 3 AI-powered products using OpenAI, Gemini, LangChain, LangGraph, MCP, and RAG. Focused on optimizing high-performance applications, AI-driven solutions, and reliable backend systems using modern technologies and scalable architectures.`;
   return (
     <main className="relative">
       <div className="screen-cv">
