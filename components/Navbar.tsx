@@ -101,13 +101,26 @@ export default function Navbar() {
             {dark ? "Light" : "Dark"}
           </button>
           {path.startsWith("/cv") ? (
-            <a
-              href="/api/resume"
-              download="Dinesh_Bamaniya_Resume.pdf"
-              className="btn btn-primary !px-2.5 !py-1.5 text-xs sm:!px-3 sm:text-sm"
-            >
-              Download PDF
-            </a>
+            <>
+              <a
+                href="/api/resume"
+                download="Dinesh_Bamaniya_Resume.pdf"
+                aria-label="Download resume as PDF"
+                className="btn btn-primary !px-2.5 !py-1.5 text-xs sm:!px-3 sm:text-sm"
+              >
+                <span className="sm:hidden">PDF</span>
+                <span className="hidden sm:inline">Download PDF</span>
+              </a>
+              <a
+                href="/api/resume-docx"
+                download="Dinesh_Bamaniya_Resume.docx"
+                aria-label="Download resume as DOCX"
+                className="btn btn-primary !px-2.5 !py-1.5 text-xs sm:!px-3 sm:text-sm"
+              >
+                <span className="sm:hidden">DOCX</span>
+                <span className="hidden sm:inline">Download DOCX</span>
+              </a>
+            </>
           ) : (
             <Link
               href="/#contact"
