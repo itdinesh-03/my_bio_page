@@ -10,7 +10,7 @@ Full-stack developer specializing in enterprise e-commerce platforms and fleet m
 
 - Built E-Commerce — multi-vendor print-on-demand with Node services and 100+ REST APIs
 - Async image/mockup pipeline with Bull + Redis and a dedicated Sharp/S3 processor
-- Integrated payment gateways: Stripe, PayPal, Razorpay, Mollie, CCAvenue
+- Integrated payment gateways: Stripe, PayPal, Razorpay, Mollie
 - Built COSMA — aircraft fleet management with real-time dashboards and RBAC
 - Led Angular (v16–20) apps with PWA and SSR
 

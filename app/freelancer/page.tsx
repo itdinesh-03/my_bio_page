@@ -39,7 +39,7 @@ const services = [
   [
     "🛒",
     "E-commerce & payments",
-    "Multi-vendor marketplaces, Stripe, PayPal, Razorpay, Mollie and CCAvenue, queues and search.",
+    "Multi-vendor marketplaces, Stripe, PayPal, Razorpay, Mollie, queues and search.",
     ["Stripe", "Redis", "Elasticsearch", "Bull"],
   ],
   [

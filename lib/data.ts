@@ -9,12 +9,12 @@ export const skills: Record<string, string[]> = {
   Backend: ["Node.js", "Express.js", "FastAPI", "REST APIs", "Microservices Architecture"],
   "AI / Agents": ["AI-powered solutions", "AI Agents", "LangChain", "LangGraph", "MCP", "RAG"],
   Database: ["Database management", "MySQL", "PostgreSQL", "MongoDB", "Redis", "Elasticsearch"],
-  Tools: ["Docker", "AWS", "GitLab", "GitLab CI/CD", "GitHub"],
+  Tools: ["Docker", "Docker Compose", "Kubernetes", "AWS", "GitLab", "GitLab CI/CD", "GitHub", "GitHub Actions"],
 };
 
 export const work = [
   "Delivered 6+ Node.js microservices and 100+ REST APIs for a multi-vendor commerce platform, consolidating admin, vendor, customer, scheduling, queue, and image-processing workflows across 5 stakeholder groups.",
-  "Integrated 5 payment gateways—Stripe, PayPal, Razorpay, Mollie, and CCAvenue—into PWA and SSR storefront checkouts, enabling 5 repeatable payment paths from shared integration workflows.",
+  "Integrated 4 payment gateways—Stripe, PayPal, Razorpay, and Mollie—into PWA and SSR storefront checkouts, enabling 4 repeatable payment paths from shared integration workflows.",
   "Engineered COSMA, a 3-module aircraft fleet system on Angular 19 and Node.js, covering real-time dashboards, work orders, and role-based access control for 3 core operational areas.",
   "Modernized delivery across 3 Angular application types and 5 framework releases (16–22), coordinating PWA and SSR releases across 2 portal types and storefront applications.",
   "Shipped 3 AI products across digital-twin, tool-calling, and RAG use cases using Python, Node.js, React.js, LangChain, LangGraph, MCP, PostgreSQL, and MongoDB.",
@@ -180,7 +180,7 @@ export const projects: Project[] = [
     stack: ["Node.js", "React.js", "MySQL", "Clio", "Legalesign"],
     points: [
       "Legalesign ↔ Clio secure document flow",
-      "Automated retrieval, status updates and uploads",
+      "Automated retrieval, status updates, and uploads",
       "React UI with search and filters",
     ],
     summary:

@@ -1,93 +1,102 @@
-import { Document, Page, StyleSheet, Text, View } from "@react-pdf/renderer";
-import { EMAIL, GITHUB, LINKEDIN, PHONE } from "@/lib/data";
+import {
+  Document,
+  Link,
+  Page,
+  StyleSheet,
+  Text,
+  View,
+} from "@react-pdf/renderer";
+import { EMAIL, GITHUB, LINKEDIN, PHONE, PHONE_LINK } from "@/lib/data";
 import { getSiteUrl, SITE_URL_FALLBACK } from "@/lib/seo";
 
+// Keep all resume text plain ASCII (no en/em dashes, pipes, or ampersands) so ATS parsers read it verbatim.
+// Each category renders as its own bullet; skills within a category are comma-separated.
 const resumeSkills = [
   ["Programming Languages", "JavaScript, TypeScript, Python"],
+  ["Frontend", "Angular, React.js, Next.js, PWA, SSR, HTML5, CSS3"],
+  ["Backend", "Node.js, Express.js, FastAPI, REST APIs, Microservices"],
   [
-    "Frontend Development",
-    "Angular, React.js, Next.js, Progressive Web Applications (PWA), Server-Side Rendering (SSR), HTML5, CSS3",
+    "AI",
+    "AI Agents, LangChain, LangGraph, Model Context Protocol (MCP), RAG, OpenAI, Gemini",
   ],
   [
-    "Backend Development",
-    "Node.js, Express.js, FastAPI, RESTful APIs, Microservices Architecture, System Design",
+    "Databases",
+    "MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch, Vector Search",
   ],
   [
-    "AI & Generative AI",
-    "Generative AI, AI Agents, LangChain, LangGraph, Model Context Protocol (MCP), Retrieval-Augmented Generation (RAG), OpenAI, Google Gemini",
+    "Cloud and DevOps",
+    "AWS, Amazon S3, Docker, Docker Compose, Kubernetes, GitLab CI/CD, GitHub Actions, GitHub, CI/CD Pipelines",
   ],
   [
-    "Databases & Search",
-    "MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch, Database Management, Vector Search",
+    "Architecture",
+    "Third-Party API and Payment Gateway Integration, Background Job Processing",
   ],
-  [
-    "Cloud & DevOps",
-    "AWS, Amazon S3, Docker, GitLab, GitLab CI/CD, GitHub, CI/CD Pipelines",
-  ],
-  [
-    "Architecture & Integrations",
-    "Third-Party API Integration, Payment Gateway Integration, Asynchronous Processing, Background Job Processing",
-  ],
-  ["Payment Technologies", "Stripe, PayPal, Razorpay and Mollie"],
+  ["Payments", "Stripe, PayPal, Razorpay, Mollie"],
 ] as const;
 
+// Add certificates as one line each, e.g. "AWS Certified Developer - Associate, Amazon Web Services (2024)".
+// The section is hidden while this list is empty.
+const certifications: string[] = [];
+
 const experience = [
-  "Developed and delivered 6+ Node.js microservices and 100+ RESTful APIs for a multi-vendor e-commerce platform, integrating admin, vendor, customer, scheduling, background job processing, and image-processing workflows across 5 stakeholder groups.",
+  "Built 6+ Node.js microservices and 100+ REST APIs supporting 5 stakeholder groups on a multi-vendor commerce platform.",
 
-  "Connected 4 third-party payment gateways—Stripe, PayPal, Razorpay, and Mollie—to Progressive Web Application (PWA) and Server-Side Rendering (SSR) storefronts, enabling reusable payment workflows and secure checkout processes.",
+  "Designed scalable system architectures and implemented CI/CD pipelines using GitLab CI/CD and GitHub Actions to automate deployments.",
 
-  "Designed and delivered COSMA, an aircraft fleet management system comprising 3 core modules using Angular 19 and Node.js, delivering real-time operational dashboards, work order management, and Role-Based Access Control (RBAC).",
+  "Integrated 4 payment gateways (Stripe, PayPal, Razorpay, Mollie) into PWA and SSR storefront checkouts.",
 
-  "Led Angular application modernization across 3 application types, upgrading and maintaining applications across Angular versions 16–22 while coordinating PWA, Server-Side Rendering (SSR), and storefront deployments.",
+  "Designed COSMA, a 3-module aircraft fleet system on Angular 19 and Node.js, with real-time dashboards and RBAC.",
 
-  "Engineered 3 AI-powered products covering Digital Twin platforms, tool-calling AI agents, and Retrieval-Augmented Generation (RAG) solutions using Python, Node.js, React.js, LangChain, LangGraph, Model Context Protocol (MCP), PostgreSQL, and MongoDB.",
+  "Led upgrades of 3 Angular applications across 5 major versions (16 to 22), coordinating PWA and SSR releases.",
+
+  "Engineered 3 AI products (digital twin, tool-calling agents, RAG) using Python, LangGraph, and MCP.",
 ];
 
 const projects = [
   {
-    title: "MindBank AI – AI-Powered Digital Twin Platform",
+    title: "MindBank AI - AI-Powered Digital Twin Platform",
     bullets: [
-      "Delivered an AI-powered Digital Twin platform integrating 3 AI technologies—OpenAI, ElevenLabs, and Tavus—for photorealistic avatars, voice cloning, and video generation, reducing simulation development time by 25%.",
+      "Delivered an AI digital twin platform integrating OpenAI, ElevenLabs, and Tavus for avatars and voice cloning.",
 
-      "Designed a 3-layer knowledge architecture with vector search and contextual retrieval, enabling real-time AI avatar conversations through 1 unified conversational interface.",
+      "Reduced simulation development time by 25% with real-time AI avatar conversations.",
 
-      "Developed two core B2B SaaS capabilities—organization management and Stripe subscription billing—to support recurring payment workflows.",
+      "Designed a 3-layer knowledge architecture with vector search and contextual retrieval.",
 
-      "Built backend services using Python and FastAPI with PostgreSQL, integrating 3 external AI capabilities for conversational avatar experiences.",
+      "Built Stripe subscription billing and organization management for B2B SaaS customers.",
+
+      "Developed FastAPI backend services with PostgreSQL, integrating 3 external AI capabilities.",
     ],
     technologies:
       "Next.js, Python, FastAPI, OpenAI, Generative AI, LLMs, Vector Search, RAG, ElevenLabs, Tavus, Stripe, REST APIs",
   },
   {
-    title: "E-Commerce – Multi-Vendor Print-on-Demand Platform",
+    title: "E-Commerce - Multi-Vendor Print-on-Demand Platform",
     bullets: [
-      "Architected a multi-vendor e-commerce ecosystem comprising 3 integrated applications: Angular-based admin/vendor portals and storefronts, and a Next.js-based product designer, supported by Node.js, Express.js REST APIs, MySQL, and MongoDB.",
+      "Architected a multi-vendor commerce ecosystem: Angular admin and storefronts plus a Next.js product designer.",
 
-      "Engineered an **asynchronous image processing and mockup generation pipeline** using Bull and Redis, enabling automated generation of campaign mockups and print-ready production files.",
+      "Implemented an asynchronous image pipeline with Bull and Redis for automated campaign mockups.",
 
-      "Created a dedicated Node.js image processing service using **Sharp and AWS S3** for image transformation, optimization, and scalable cloud storage.",
+      "Created a Node.js image service with Sharp and AWS S3 for transformation and scalable storage.",
 
-      "Launched a **Progressive Web Application (PWA) and Server-Side Rendering (SSR)**-enabled storefront (Ophella), improving storefront performance, accessibility, and user experience.",
+      "Launched a PWA and SSR storefront (Ophella) for faster performance and better accessibility.",
 
-      "Enabled secure payment processing and flexible checkout experiences through **4 payment gateways**—Stripe, PayPal, Razorpay, and Mollie.",
-
-      "Delivered scalable backend integrations using RESTful APIs, MongoDB, MySQL, Redis, and Elasticsearch to support e-commerce operations and product search.",
+      "Developed scalable REST integrations with MongoDB, MySQL, Redis, and Elasticsearch for product search.",
     ],
     technologies:
-      " Angular, Next.js, Node.js, Express.js, REST APIs, MySQL, Sharp, AWS S3, Stripe, PayPal, Razorpay, PWA, SSR",
+      "Angular, Next.js, Node.js, Express.js, REST APIs, MySQL, Sharp, AWS S3, Stripe, PayPal, Razorpay, PWA, SSR",
   },
   {
-    title: "AskNova AI – Tool-Calling AI Agent Platform",
+    title: "AskNova AI - Tool-Calling AI Agent Platform",
     bullets: [
-      "Built 1 AI agent integrating 3 capabilities—Google Gemini, RAG retrieval, and MCP tool calling—for intelligent responses and external tool execution.",
+      "Created an AI agent combining Google Gemini, RAG retrieval, and MCP tool calling.",
 
-      "Implemented 2 memory layers—short-term conversational memory and long-term persistent memory—to maintain context across AI interactions.",
+      "Added short-term and long-term memory to keep context across AI conversations.",
 
-      "Established 2 Human-in-the-Loop approval workflows for sensitive operations, including email execution and memory writes.",
+      "Established 2 human-in-the-loop approval workflows for email sending and memory writes.",
 
-      "Added real-time Server-Sent Events (SSE) streaming and file attachment support for interactive AI conversations and document-based queries using React.js and Node.js.",
+      "Enabled real-time SSE streaming and file attachments for document-based questions.",
 
-      "Automated AI agent orchestration using LangChain and LangGraph to manage multi-step workflows, tool execution, and state management.",
+      "Automated multi-step agent workflows with LangChain and LangGraph, including tool execution and state.",
     ],
     technologies:
       "React.js, Node.js, LangChain, LangGraph, Model Context Protocol (MCP), Google Gemini, RAG, SSE, AI Agents, Human-in-the-Loop (HITL)",
@@ -142,49 +151,24 @@ const styles = StyleSheet.create({
   paragraph: {
     marginBottom: 2,
   },
-  skillRow: {
-    flexDirection: "row",
-    marginBottom: 2,
-  },
-  skillLabel: {
-    width: 92,
-    fontFamily: "Helvetica-Bold",
-  },
-  skillValue: {
-    flex: 1,
-  },
-  row: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "flex-end",
-  },
-  rowTitle: {
-    flex: 1,
+  entryTitle: {
     fontFamily: "Helvetica-Bold",
   },
   meta: {
     fontFamily: "Helvetica",
     color: "#444444",
   },
-  date: {
-    marginLeft: 12,
-    fontSize: 9.2,
-    color: "#444444",
-  },
-  bulletRow: {
-    flexDirection: "row",
+  // The bullet glyph lives in the same Text run as its content; a separate
+  // bullet element gets extracted out of order by ATS parsers.
+  bulletItem: {
     marginBottom: 1,
-    paddingLeft: 16,
-  },
-  bullet: {
-    width: 10,
-  },
-  bulletText: {
-    flex: 1,
+    paddingLeft: 20,
+    textIndent: -6,
   },
   technology: {
-    marginTop: 2,
+    marginTop: 1,
     marginBottom: 2,
+    paddingLeft: 14,
     fontSize: 9.4,
     color: "#444444",
   },
@@ -222,12 +206,10 @@ function BulletList({ items }: { items: readonly string[] }) {
   return (
     <View>
       {items.map((item) => (
-        <View style={styles.bulletRow} key={item}>
-          <Text style={styles.bullet}>-</Text>
-          <Text style={styles.bulletText}>
-            <BoldText text={item} />
-          </Text>
-        </View>
+        <Text style={styles.bulletItem} key={item}>
+          {"• "}
+          <BoldText text={item} />
+        </Text>
       ))}
     </View>
   );
@@ -242,6 +224,8 @@ export default function ResumePdf() {
     : configuredUrl;
   const portfolioUrl = siteUrl.replace(/\/+$/, "");
   const linkedin = LINKEDIN.replace(/^https:\/\/www\./, "https://");
+  // Plain-text display (no protocol) for ATS; Link keeps each item clickable.
+  const stripProtocol = (url: string) => url.replace(/^https?:\/\//, "");
 
   return (
     <Document
@@ -255,53 +239,103 @@ export default function ResumePdf() {
           <Text style={styles.role}>
             Full Stack Developer - Angular, Node.js, Microservices and Python
           </Text>
+        </View>
+
+        <View style={styles.section}>
+          <SectionTitle>Contact Information</SectionTitle>
+          {/* One labeled contact per line in a single column so ATS parsers
+              and copy/paste keep each detail separate. */}
           <Text style={styles.contact}>Location: Ahmedabad, India</Text>
-          <Text style={styles.contact}>Email: {EMAIL}</Text>
-          <Text style={styles.contact}>Phone: {PHONE}</Text>
-          <Text style={styles.contact}>LinkedIn: {linkedin}</Text>
           <Text style={styles.contact}>
-            GitHub: {GITHUB} | Portfolio: {portfolioUrl}
+            {"Email: "}
+            <Link src={`mailto:${EMAIL}`}>{EMAIL}</Link>
+          </Text>
+          <Text style={styles.contact}>
+            {"Phone: "}
+            <Link src={PHONE_LINK}>{PHONE}</Link>
+          </Text>
+          <Text style={styles.contact}>
+            {"LinkedIn: "}
+            <Link src={linkedin}>{stripProtocol(linkedin)}</Link>
+          </Text>
+          <Text style={styles.contact}>
+            {"GitHub: "}
+            <Link src={GITHUB}>{stripProtocol(GITHUB)}</Link>
+          </Text>
+          <Text style={styles.contact}>
+            {"Portfolio: "}
+            <Link src={portfolioUrl}>{stripProtocol(portfolioUrl)}</Link>
           </Text>
         </View>
 
         <View style={styles.section}>
           <SectionTitle>Professional Summary</SectionTitle>
           <Text style={styles.paragraph}>
-            <BoldText text="Full Stack Developer with **5+ years of experience** building and delivering scalable web applications across e-commerce, aviation, and Generative AI domains. Skilled in **Angular, React.js, Next.js, Node.js, Express.js, Python, FastAPI, and AWS**, with expertise in microservices architecture, REST API development, database management, and cloud integrations. Delivered **100+ REST APIs, integrated 4 payment gateways, and engineered 3 AI-powered products** using OpenAI, Gemini, LangChain, LangGraph, MCP, and RAG. Focused on optimizing high-performance applications, AI-driven solutions, and reliable backend systems using modern technologies and scalable architectures." />
+            <BoldText text="Full Stack Developer with **5+ years** building scalable web applications in e-commerce, aviation, and Generative AI. Delivered **100+ REST APIs**, integrated **4 payment gateways**, and shipped **3 AI-powered products**. Focused on reliable backend systems and AI-driven products." />
           </Text>
         </View>
 
         <View style={styles.section}>
           <SectionTitle>Skills</SectionTitle>
-          {resumeSkills.map(([label, value]) => (
-            <View style={styles.skillRow} key={label}>
-              <Text style={styles.skillLabel}>{label}:</Text>
-              <Text style={styles.skillValue}>{value}</Text>
-            </View>
-          ))}
+          <BulletList
+            items={resumeSkills.map(
+              ([label, value]) => `**${label}:** ${value}`,
+            )}
+          />
+        </View>
+
+        {/* Title, company, and dates stay in one text flow; a right-aligned
+            date column is extracted out of order by ATS parsers. */}
+        <View style={styles.section}>
+          <SectionTitle>Professional Experience</SectionTitle>
+          <Text style={styles.entryTitle}>
+            Full Stack Developer -{" "}
+            <Text style={styles.meta}>iFlair Web Technologies Pvt. Ltd</Text>
+          </Text>
+          <Text style={[styles.meta, styles.paragraph]}>
+            May 2021 - Present, Ahmedabad, India
+          </Text>
+          <BulletList items={experience} />
         </View>
 
         <View style={styles.section}>
-          <SectionTitle>Work Experience</SectionTitle>
-          <View style={styles.row}>
-            <Text style={styles.rowTitle}>
-              Full Stack Developer{" "}
-              <Text style={styles.meta}>
-                - iFlair Web Technologies Pvt. Ltd
-              </Text>
-            </Text>
-            <Text style={styles.date}>May 2021 - Present</Text>
-          </View>
-          <BulletList items={experience} />
+          <SectionTitle>Education</SectionTitle>
+          <Text style={styles.entryTitle}>
+            Bachelor of Engineering (B.E.), Computer Engineering
+          </Text>
+          <Text style={[styles.meta, styles.paragraph]}>
+            Om Engineering College, Junagadh, 2017 - 2021, CGPA: 8.52
+          </Text>
+          <Text style={styles.entryTitle}>
+            Higher Secondary Certificate (HSC), Science
+          </Text>
+          <Text style={[styles.meta, styles.paragraph]}>
+            Samarth International School, Junagadh, 2017
+          </Text>
+          <Text style={styles.entryTitle}>
+            Secondary School Certificate (SSC)
+          </Text>
+          <Text style={[styles.meta, styles.paragraph]}>
+            Shree Maruti Vidhyalay School, Chorvad, 2015
+          </Text>
         </View>
+
+        {certifications.length > 0 && (
+          <View style={styles.section}>
+            <SectionTitle>Certifications</SectionTitle>
+            {certifications.map((cert) => (
+              <Text key={cert} style={styles.paragraph}>
+                {cert}
+              </Text>
+            ))}
+          </View>
+        )}
 
         <View style={styles.section}>
           <SectionTitle>Projects</SectionTitle>
           {projects.map((project) => (
             <View style={styles.project} key={project.title} wrap={false}>
-              <View style={styles.row}>
-                <Text style={styles.rowTitle}>{project.title}</Text>
-              </View>
+              <Text style={styles.entryTitle}>{project.title}</Text>
               <BulletList items={project.bullets} />
               <Text style={styles.technology}>
                 <Text style={{ fontFamily: "Helvetica-Bold" }}>
@@ -315,38 +349,13 @@ export default function ResumePdf() {
             <Text style={{ fontFamily: "Helvetica-Bold", color: "#111111" }}>
               More case studies:
             </Text>{" "}
-            <Text style={{ fontFamily: "Helvetica-Bold", color: "#1f4e79" }}>
-              {portfolioUrl}/projects
-            </Text>
+            <Link
+              src={`${portfolioUrl}/projects`}
+              style={{ fontFamily: "Helvetica-Bold", color: "#1f4e79" }}
+            >
+              {stripProtocol(portfolioUrl)}/projects
+            </Link>
           </Text>
-        </View>
-
-        <View style={styles.section}>
-          <SectionTitle>Education</SectionTitle>
-          <View style={styles.row}>
-            <Text style={styles.rowTitle}>
-              Bachelor of Engineering (B.E.), Computer Engineering{" "}
-              <Text style={styles.meta}>
-                - Om Engineering College, Junagadh
-              </Text>
-            </Text>
-            <Text style={styles.date}>2017 - 2021</Text>
-          </View>
-          <Text style={styles.paragraph}>CGPA: 8.52</Text>
-          <View style={styles.row}>
-            <Text style={styles.rowTitle}>
-              HSC{" "}
-              <Text style={styles.meta}>- Samarth International, Junagadh</Text>
-            </Text>
-            <Text style={styles.date}>2017</Text>
-          </View>
-          <View style={styles.row}>
-            <Text style={styles.rowTitle}>
-              SSC{" "}
-              <Text style={styles.meta}>- Shree Maruti Vidhyalay, Chorvad</Text>
-            </Text>
-            <Text style={styles.date}>2015</Text>
-          </View>
         </View>
       </Page>
     </Document>
