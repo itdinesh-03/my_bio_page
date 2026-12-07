@@ -27,6 +27,10 @@ export const resumeSkills = [
     "Payment Gateways",
     "Payment Gateway Integration: Stripe, PayPal, Razorpay, Mollie",
   ],
+  [
+    "Soft Skills",
+    "Technical Leadership, Cross-Functional Collaboration, Problem Solving, System Design and Architectural Thinking, Time Management",
+  ],
 ] as const;
 
 // Each soft skill renders as its own bullet: bold label, then a one-line proof point.

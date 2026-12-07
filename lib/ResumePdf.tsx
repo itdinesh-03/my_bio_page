@@ -19,7 +19,7 @@ import {
   resumeRole,
   resumeSkills,
   resumeSummary,
-  softSkills,
+  // softSkills,
 } from "@/lib/resumeContent";
 import { getSiteUrl, SITE_URL_FALLBACK } from "@/lib/seo";
 
@@ -130,7 +130,13 @@ function BoldText({ text }: { text: string }) {
 }
 
 function SectionTitle({ children }: { children: string }) {
-  return <Text style={styles.sectionTitle}>{children}</Text>;
+  // minPresenceAhead moves the heading to the next page when there isn't room
+  // for the content after it, so a heading is never stranded at a page bottom.
+  return (
+    <Text style={styles.sectionTitle} minPresenceAhead={60}>
+      {children}
+    </Text>
+  );
 }
 
 function BulletList({ items }: { items: readonly string[] }) {
@@ -213,12 +219,12 @@ export default function ResumePdf() {
           />
         </View>
 
-        <View style={styles.section}>
+        {/* <View style={styles.section}>
           <SectionTitle>Soft Skills</SectionTitle>
           <BulletList
             items={softSkills.map(([label, value]) => `**${label}:** ${value}`)}
           />
-        </View>
+        </View> */}
 
         {/* Title, company, and dates stay in one text flow; a right-aligned
             date column is extracted out of order by ATS parsers. */}

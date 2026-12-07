@@ -21,7 +21,7 @@ import {
   resumeRole,
   resumeSkills,
   resumeSummary,
-  softSkills,
+  // softSkills,
 } from "@/lib/resumeContent";
 import { getSiteUrl, SITE_URL_FALLBACK } from "@/lib/seo";
 
@@ -147,8 +147,8 @@ export async function buildResumeDocx(): Promise<Buffer> {
     sectionTitle("Skills"),
     ...resumeSkills.map(([label, value]) => bullet(`**${label}:** ${value}`)),
 
-    sectionTitle("Soft Skills"),
-    ...softSkills.map(([label, value]) => bullet(`**${label}:** ${value}`)),
+    // sectionTitle("Soft Skills"),
+    // ...softSkills.map(([label, value]) => bullet(`**${label}:** ${value}`)),
 
     sectionTitle("Professional Experience"),
     new Paragraph({
