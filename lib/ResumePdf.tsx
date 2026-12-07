@@ -47,13 +47,13 @@ const projects = [
   {
     title: "MindBank AI – AI-Powered Digital Twin Platform",
     bullets: [
-      "Engineered an AI-powered Digital Twin platform integrating 3 AI technologies—OpenAI, ElevenLabs, and Tavus—for photorealistic avatars, voice cloning, and video generation, reducing simulation development time by 25%.",
+      "Delivered an AI-powered Digital Twin platform integrating 3 AI technologies—OpenAI, ElevenLabs, and Tavus—for photorealistic avatars, voice cloning, and video generation, reducing simulation development time by 25%.",
 
       "Designed a 3-layer knowledge architecture with vector search and contextual retrieval, enabling real-time AI avatar conversations through 1 unified conversational interface.",
 
       "Developed two core B2B SaaS capabilities—organization management and Stripe subscription billing—to support recurring payment workflows.",
 
-      "Engineered backend services using Python and FastAPI with PostgreSQL, integrating 3 external AI capabilities for conversational avatar experiences.",
+      "Built backend services using Python and FastAPI with PostgreSQL, integrating 3 external AI capabilities for conversational avatar experiences.",
     ],
     technologies:
       "Next.js, Python, FastAPI, OpenAI, Generative AI, LLMs, Vector Search, RAG, ElevenLabs, Tavus, Stripe, REST APIs",
@@ -61,17 +61,17 @@ const projects = [
   {
     title: "E-Commerce – Multi-Vendor Print-on-Demand Platform",
     bullets: [
-      "Designed a multi-vendor e-commerce ecosystem comprising 3 integrated applications: Angular-based admin/vendor portals and storefronts, and a Next.js-based product designer, supported by Node.js, Express.js REST APIs, MySQL, and MongoDB.",
+      "Architected a multi-vendor e-commerce ecosystem comprising 3 integrated applications: Angular-based admin/vendor portals and storefronts, and a Next.js-based product designer, supported by Node.js, Express.js REST APIs, MySQL, and MongoDB.",
 
       "Engineered an **asynchronous image processing and mockup generation pipeline** using Bull and Redis, enabling automated generation of campaign mockups and print-ready production files.",
 
-      "Built a dedicated Node.js image processing service using **Sharp and AWS S3** for image transformation, optimization, and scalable cloud storage.",
+      "Created a dedicated Node.js image processing service using **Sharp and AWS S3** for image transformation, optimization, and scalable cloud storage.",
 
       "Launched a **Progressive Web Application (PWA) and Server-Side Rendering (SSR)**-enabled storefront (Ophella), improving storefront performance, accessibility, and user experience.",
 
       "Enabled secure payment processing and flexible checkout experiences through **4 payment gateways**—Stripe, PayPal, Razorpay, and Mollie.",
 
-      "Built scalable backend integrations using RESTful APIs, MongoDB, MySQL, Redis, and Elasticsearch to support e-commerce operations and product search.",
+      "Delivered scalable backend integrations using RESTful APIs, MongoDB, MySQL, Redis, and Elasticsearch to support e-commerce operations and product search.",
     ],
     technologies:
       " Angular, Next.js, Node.js, Express.js, REST APIs, MySQL, Sharp, AWS S3, Stripe, PayPal, Razorpay, PWA, SSR",
@@ -79,13 +79,13 @@ const projects = [
   {
     title: "AskNova AI – Tool-Calling AI Agent Platform",
     bullets: [
-      "Designed 1 AI agent integrating 3 capabilities—Google Gemini, RAG retrieval, and MCP tool calling—for intelligent responses and external tool execution.",
+      "Built 1 AI agent integrating 3 capabilities—Google Gemini, RAG retrieval, and MCP tool calling—for intelligent responses and external tool execution.",
 
       "Implemented 2 memory layers—short-term conversational memory and long-term persistent memory—to maintain context across AI interactions.",
 
       "Established 2 Human-in-the-Loop approval workflows for sensitive operations, including email execution and memory writes.",
 
-      "Enabled real-time Server-Sent Events (SSE) streaming and file attachment support for interactive AI conversations and document-based queries using React.js and Node.js.",
+      "Added real-time Server-Sent Events (SSE) streaming and file attachment support for interactive AI conversations and document-based queries using React.js and Node.js.",
 
       "Automated AI agent orchestration using LangChain and LangGraph to manage multi-step workflows, tool execution, and state management.",
     ],
