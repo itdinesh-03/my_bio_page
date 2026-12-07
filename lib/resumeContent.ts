@@ -5,7 +5,7 @@ export const resumeSkills = [
   ["Frontend", "Angular, React.js, Next.js, PWA, SSR, HTML5, CSS3"],
   [
     "Backend",
-    "Node.js, Express.js, FastAPI, REST APIs, REST API Design, Microservices Architecture",
+    "Node.js, Express.js, NestJS, FastAPI, REST APIs, REST API Design, Microservices Architecture",
   ],
   [
     "AI",

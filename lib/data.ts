@@ -6,7 +6,7 @@ export const GITHUB = "https://github.com/itdinesh-03";
 export const skills: Record<string, string[]> = {
   Languages: ["JavaScript", "TypeScript", "Python"],
   Frontend: ["Angular", "React.js", "Next.js", "PWA", "SSR"],
-  Backend: ["Node.js", "Express.js", "FastAPI", "REST APIs", "Microservices Architecture"],
+  Backend: ["Node.js", "Express.js", "NestJS", "FastAPI", "REST APIs", "Microservices Architecture"],
   "AI / Agents": ["AI-powered solutions", "AI Agents", "LangChain", "LangGraph", "MCP", "RAG"],
   Database: ["Database management", "MySQL", "PostgreSQL", "MongoDB", "Redis", "Elasticsearch"],
   Tools: ["Docker", "Docker Compose", "Kubernetes", "AWS", "GitLab", "GitLab CI/CD", "GitHub", "GitHub Actions"],
