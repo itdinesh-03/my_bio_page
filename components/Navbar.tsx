@@ -104,7 +104,7 @@ export default function Navbar() {
             <>
               <a
                 href="/api/resume"
-                download="Dinesh_Bamaniya_Resume.pdf"
+                download="dinesh_bamaniya_full_stack_developer_CV.pdf"
                 aria-label="Download resume as PDF"
                 className="btn btn-primary !px-2.5 !py-1.5 text-xs sm:!px-3 sm:text-sm"
               >
@@ -113,7 +113,7 @@ export default function Navbar() {
               </a>
               <a
                 href="/api/resume-docx"
-                download="Dinesh_Bamaniya_Resume.docx"
+                download="dinesh_bamaniya_full_stack_developer_CV.docx"
                 aria-label="Download resume as DOCX"
                 className="btn btn-primary !px-2.5 !py-1.5 text-xs sm:!px-3 sm:text-sm"
               >

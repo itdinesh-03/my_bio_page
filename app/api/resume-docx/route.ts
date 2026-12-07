@@ -10,7 +10,7 @@ export async function GET() {
     headers: {
       "Cache-Control": "no-store",
       "Content-Disposition":
-        'attachment; filename="Dinesh_Bamaniya_Resume.docx"',
+        'attachment; filename="dinesh_bamaniya_full_stack_developer_CV.docx"',
       "Content-Length": String(docx.byteLength),
       "Content-Type":
         "application/vnd.openxmlformats-officedocument.wordprocessingml.document",

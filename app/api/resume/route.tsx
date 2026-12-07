@@ -11,7 +11,7 @@ export async function GET() {
     headers: {
       "Cache-Control": "no-store",
       "Content-Disposition":
-        'attachment; filename="Dinesh_Bamaniya_Resume.pdf"',
+        'attachment; filename="dinesh_bamaniya_full_stack_developer_CV.pdf"',
       "Content-Length": String(pdf.byteLength),
       "Content-Type": "application/pdf",
     },
