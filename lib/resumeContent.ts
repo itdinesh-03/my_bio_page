@@ -5,7 +5,7 @@ export const resumeSkills = [
   ["Frontend", "Angular, React.js, Next.js, PWA, SSR, HTML5, CSS3"],
   [
     "Backend",
-    "Node.js, Express.js, NestJS, FastAPI, REST APIs, REST API Design, Microservices Architecture",
+    "Node.js, Express.js, NestJS, FastAPI, REST APIs, Microservices Architecture",
   ],
   [
     "AI",
@@ -25,11 +25,11 @@ export const resumeSkills = [
   ],
   [
     "Payment Gateways",
-    "Payment Gateway Integration: Stripe, PayPal, Razorpay, Mollie",
+    "Stripe, PayPal, Razorpay, Mollie, Payment Gateway Integration",
   ],
   [
     "Soft Skills",
-    "Technical Leadership, Cross-Functional Collaboration, Problem Solving, System Design and Architectural Thinking, Time Management",
+    "Technical Leadership, Cross-Functional Collaboration, Problem-Solving, Systems Architecture, Time Management",
   ],
 ] as const;
 
@@ -41,10 +41,10 @@ export const softSkills = [
   ],
   [
     "Cross-Functional Collaboration",
-    "Delivered APIs supporting 5 stakeholder groups on a multi-vendor platform",
+    "Delivered APIs supporting 5 stakeholder groups on a multivendor platform",
   ],
   [
-    "Problem Solving",
+    "Problem-Solving",
     "Debugged and optimized complex systems across MySQL, PostgreSQL, MongoDB, Redis, and Elasticsearch",
   ],
   [
@@ -70,19 +70,19 @@ export const softSkills = [
 export const certifications: string[] = [];
 
 export const experience = [
-  "Designed REST APIs and built 6+ Node.js and Express.js microservices (100+ REST APIs) supporting 5 stakeholder groups on a scalable multi-vendor e-commerce platform using Microservices Architecture.",
+  "Built **100+ REST APIs** across **6+ Node.js and Express.js microservices** for a multivendor e-commerce platform, serving **5 stakeholder groups** (admin, vendor, customer, scheduling, and image workflows) on a single Microservices Architecture.",
 
-  "Integrated 4 payment gateways (Stripe, PayPal, Razorpay, Mollie) into PWA and SSR e-commerce storefront checkouts.",
+  "Integrated **4 payment gateways** into PWA and SSR storefront checkouts, giving shoppers **4 payment options** from one shared integration.",
 
-  "Developed COSMA, a 3-module aviation (aircraft fleet management) application on Angular 19, Node.js, and MySQL, with real-time dashboards and role-based access control (RBAC).",
+  "Developed COSMA, a **3-module** aircraft fleet management application on Angular 19, Node.js, and MySQL, covering real-time dashboards, work orders, and role-based access across **3 operational areas**.",
 
-  "Led upgrades of 3 Angular applications across 5 major versions (16 to 22), coordinating PWA and SSR releases.",
+  "Led upgrades of **3 Angular applications** across **5 major versions** (16 to 22), coordinating PWA and SSR releases for **2 portal types** and the storefront.",
 
-  "Handled database management and design across MySQL, PostgreSQL, MongoDB, and Redis, including query optimization and Elasticsearch product search.",
+  "Optimized schemas and queries across **4 databases** (MySQL, PostgreSQL, MongoDB, and Redis) and powered catalog search with Elasticsearch.",
 
-  "Developed 3 AI-powered solutions (digital twin, tool-calling agents, RAG) using Python, FastAPI, LangChain, LangGraph, and Model Context Protocol (MCP).",
+  "Engineered **3 AI-powered solutions** (digital twin, tool-calling agents, and RAG) using Python, FastAPI, LangChain, LangGraph, and Model Context Protocol (MCP), cutting digital-twin simulation development time by **25%**.",
 
-  "Containerized services with Docker, deployed on AWS (S3, RDS), and automated builds and deployments with GitLab CI/CD Pipelines and GitHub Actions.",
+  "Automated builds and deployments for **6+ services** by containerizing each service with Docker, hosting on AWS (S3, RDS), and running GitLab CI/CD Pipelines and GitHub Actions.",
 ];
 
 export const projects = [
@@ -91,32 +91,32 @@ export const projects = [
     bullets: [
       "Delivered an AI digital twin platform integrating OpenAI, ElevenLabs, and Tavus for avatars and voice cloning.",
 
-      "Reduced simulation development time by 25% with real-time AI avatar conversations.",
+      "Enabled real-time AI avatar conversations for digital twin simulations.",
 
-      "Designed a 3-layer knowledge architecture with vector search and contextual retrieval.",
+      "Structured a **3-layer knowledge architecture** with vector search and contextual retrieval.",
 
-      "Built Stripe subscription billing and organization management for B2B SaaS customers.",
+      "Implemented Stripe subscription billing and organization management for B2B SaaS customers.",
 
-      "Developed FastAPI backend services with PostgreSQL, integrating 3 external AI capabilities.",
+      "Built FastAPI backend services with PostgreSQL, integrating **3 external AI capabilities**.",
     ],
     technologies:
-      "Next.js, Python, FastAPI, PostgreSQL, OpenAI, Generative AI, LLMs, AI-Powered Solutions, Vector Search, RAG, ElevenLabs, Tavus, Stripe, REST APIs",
+      "Next.js, Python, FastAPI, PostgreSQL, OpenAI, Generative AI, LLMs, Vector Search, RAG, ElevenLabs, Tavus, Stripe, REST APIs",
   },
   {
-    title: "E-Commerce - Multi-Vendor Print-on-Demand Platform",
+    title: "E-Commerce - Multivendor Print-on-Demand Platform",
     bullets: [
-      "Architected a multi-vendor commerce ecosystem: Angular admin and storefronts plus a Next.js product designer.",
+      "Architected a multivendor commerce ecosystem with Angular admin and storefronts plus a Next.js product customization tool.",
 
       "Implemented an asynchronous image pipeline with Bull and Redis for automated campaign mockups.",
 
       "Created a Node.js image service with Sharp and AWS S3 for transformation and scalable storage.",
 
-      "Launched a PWA and SSR storefront (Ophella) for faster performance and better accessibility.",
+      "Launched a **PWA and SSR storefront** (Ophella) for faster performance and better accessibility.",
 
-      "Developed scalable REST integrations with MongoDB, MySQL, Redis, and Elasticsearch for product search.",
+      "Integrated scalable REST services with MongoDB, MySQL, Redis, and Elasticsearch to deliver fast product search.",
     ],
     technologies:
-      "Angular, Next.js, Node.js, Express.js, REST APIs, Microservices, MySQL, MongoDB, Redis, Elasticsearch, Bull, Sharp, AWS S3, Payment Gateways (Stripe, PayPal, Razorpay, Mollie), PWA, SSR",
+      "Angular, Next.js, Node.js, Express.js, REST APIs, Microservices, MySQL, MongoDB, Redis, Elasticsearch, Bull, Sharp, AWS S3, Payment Gateways, PWA, SSR",
   },
   {
     title: "AskNova AI - Tool-Calling AI Agent Platform",
@@ -125,14 +125,14 @@ export const projects = [
 
       "Added short-term and long-term memory to keep context across AI conversations.",
 
-      "Established 2 human-in-the-loop approval workflows for email sending and memory writes.",
+      "Established **2 human-in-the-loop approval workflows** for email sending and memory writes.",
 
       "Enabled real-time SSE streaming and file attachments for document-based questions.",
 
-      "Automated multi-step agent workflows with LangChain and LangGraph, including tool execution and state.",
+      "Orchestrated multistep agent workflows with graph-based state management and tool execution.",
     ],
     technologies:
-      "React.js, Node.js, LangChain, LangGraph, Model Context Protocol (MCP), Google Gemini, MongoDB, RAG, SSE, AI Agents, AI-Powered Solutions, Human-in-the-Loop (HITL)",
+      "React.js, Node.js, Google Gemini, MongoDB, SSE, AI Agents, Human-in-the-Loop (HITL)",
   },
 ];
 
@@ -145,17 +145,17 @@ export const resumeLocation = "Ahmedabad, Gujarat, India";
 
 // **double asterisks** mark bold runs (parsed by both the PDF and DOCX builders).
 export const resumeSummary =
-  "Experienced Full Stack Developer with **5+ years of full-stack development experience** building scalable e-commerce, aviation, and AI-powered applications using Angular, Node.js, Python, and modern technologies. Strong expertise in designing REST APIs and Microservices Architecture, with solid knowledge of database management (MySQL, PostgreSQL, MongoDB, Redis) and payment gateway integration. Delivered **100+ REST APIs**, integrated **4 payment gateways**, and shipped **3 AI-powered solutions** using LangChain, LangGraph, and MCP, with AWS, Docker, and GitLab CI/CD Pipelines.";
+  "Experienced Full Stack Developer with **5+ years of full-stack development experience** building scalable e-commerce, aviation, and AI-powered applications using Angular, Node.js, Python, and modern technologies. Strong expertise in building REST APIs and Microservices Architecture, with solid knowledge of database optimization and payment gateway integration. Delivered **100+ REST APIs**, integrated **4 payment gateways**, and shipped **3 AI-powered solutions**, with AWS, Docker, and GitLab CI/CD Pipelines.";
 
 export const resumeJob = {
   title: "Full Stack Developer",
-  company: "iFlair Web Technologies Pvt. Ltd",
+  company: "iFlair Web Technologies Pvt. Ltd.",
   period: "May 2021 - Present, Ahmedabad, India",
 };
 
 export const resumeEducation = [
   {
-    title: "Bachelor of Engineering (B.E.), Computer Engineering",
+    title: "Bachelor of Engineering (BE), Computer Engineering",
     detail: "Om Engineering College, Junagadh, 2017 - 2021, CGPA: 8.52",
   },
   {

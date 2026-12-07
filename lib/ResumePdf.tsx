@@ -231,7 +231,7 @@ export default function ResumePdf() {
         <View style={styles.section}>
           <SectionTitle>Professional Experience</SectionTitle>
           <Text style={styles.entryTitle}>
-            {resumeJob.title} -{" "}
+            {resumeJob.title},{" "}
             <Text style={styles.company}>{resumeJob.company}</Text>
           </Text>
           <Text style={[styles.meta, styles.paragraph]}>

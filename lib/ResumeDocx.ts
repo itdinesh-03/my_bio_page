@@ -154,7 +154,7 @@ export async function buildResumeDocx(): Promise<Buffer> {
     new Paragraph({
       keepNext: true,
       children: [
-        new TextRun({ text: `${resumeJob.title} - `, bold: true }),
+        new TextRun({ text: `${resumeJob.title}, `, bold: true }),
         new TextRun({ text: resumeJob.company, bold: true }),
       ],
     }),
