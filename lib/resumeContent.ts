@@ -2,18 +2,19 @@
 // Each category renders as its own bullet; skills within a category are comma-separated.
 export const resumeSkills = [
   ["Programming Languages", "JavaScript, TypeScript, Python"],
-  ["Frontend", "Angular, React.js, Next.js, PWA, SSR, HTML5, CSS3"],
+  ["Frontend", "Angular, React.js, Next.js"],
   [
     "Backend",
-    "Node.js, Express.js, NestJS, FastAPI, REST APIs, Microservices Architecture",
+    "Node.js, Express.js, NestJS, Python, REST APIs, Microservices Architecture",
   ],
   [
     "AI",
-    "AI-Powered Solutions, AI Agents, LangChain, LangGraph, Model Context Protocol (MCP), RAG, OpenAI, Gemini",
+    "AI Agents, LangChain, LangGraph, Model Context Protocol (MCP), RAG, ElevenLabs, Tavus, Grok",
   ],
+  ["AI Tools", "OpenAI, Claude, Cursor, GitHub Copilot, Gemini, Lovable"],
   [
     "Databases",
-    "Database Management, MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch, Vector Search",
+    "PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Elasticsearch, Vector Search, Database Management",
   ],
   [
     "Cloud and DevOps",

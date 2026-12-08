@@ -5,11 +5,52 @@ export const GITHUB = "https://github.com/itdinesh-03";
 
 export const skills: Record<string, string[]> = {
   Languages: ["JavaScript", "TypeScript", "Python"],
-  Frontend: ["Angular", "React.js", "Next.js", "PWA", "SSR"],
-  Backend: ["Node.js", "Express.js", "NestJS", "FastAPI", "REST APIs", "Microservices Architecture"],
-  "AI / Agents": ["AI-powered solutions", "AI Agents", "LangChain", "LangGraph", "MCP", "RAG"],
-  Database: ["Database management", "MySQL", "PostgreSQL", "MongoDB", "Redis", "Elasticsearch"],
-  Tools: ["Docker", "Docker Compose", "Kubernetes", "AWS", "GitLab", "GitLab CI/CD", "GitHub", "GitHub Actions"],
+  Frontend: ["Angular", "React.js", "Next.js"],
+  Backend: [
+    "Node.js",
+    "Express.js",
+    "NestJS",
+    "Python",
+    "REST APIs",
+    "Microservices Architecture",
+  ],
+  "AI / Agents": [
+    "AI Agents",
+    "LangChain",
+    "LangGraph",
+    "MCP",
+    "RAG",
+    "Grok",
+    "ElevenLabs",
+    "Tavus",
+  ],
+  "AI Tools": [
+    "OpenAI",
+    "Claude",
+    "Cursor",
+    "GitHub Copilot",
+    "Gemini",
+    "Lovable",
+  ],
+  Database: [
+    "PostgreSQL",
+    "MySQL",
+    "MariaDB",
+    "MongoDB",
+    "Redis",
+    "Elasticsearch",
+    "Database management",
+  ],
+  Tools: [
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "GitLab",
+    "GitLab CI/CD",
+    "GitHub",
+    "GitHub Actions",
+  ],
+  "Payment Gateways": ["Stripe", "PayPal", "Razorpay", "Mollie"],
 };
 
 export const work = [
