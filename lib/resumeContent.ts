@@ -2,35 +2,53 @@
 // Each category renders as its own bullet; skills within a category are comma-separated.
 export const resumeSkills = [
   ["Programming Languages", "JavaScript, TypeScript, Python"],
-  ["Frontend", "Angular, React.js, Next.js"],
+
+  ["Frontend Development", "Angular, React.js, Next.js, HTML5, CSS3"],
+
   [
-    "Backend",
-    "Node.js, Express.js, NestJS, Python, REST APIs, Microservices Architecture",
+    "Backend Development",
+    "Node.js, Express.js, NestJS, FastAPI, Python, REST APIs, Microservices",
   ],
+
   [
-    "AI",
-    "AI Agents, LangChain, LangGraph, Model Context Protocol (MCP), RAG, ElevenLabs, Tavus, Grok",
+    "AI / Agents & Frameworks",
+    "AI Agents, Agentic AI, LangChain, LangGraph, MCP (Model Context Protocol), RAG (Retrieval-Augmented Generation), Multi-Agent Systems, AI Workflows",
   ],
-  ["AI Tools", "OpenAI, Claude, Cursor, GitHub Copilot, Gemini, Lovable"],
+
   [
-    "Databases",
-    "PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Elasticsearch, Vector Search, Database Management",
+    "AI Models & Platforms",
+    "OpenAI, Claude (Anthropic), Gemini (Google), Grok (xAI)",
   ],
+
+  ["AI Development Tools", "Cursor, GitHub Copilot, Lovable, Claude Code"],
+
   [
-    "Cloud and DevOps",
-    "AWS, Amazon S3, Docker, Docker Compose, Kubernetes, GitLab CI/CD Pipelines, GitLab, GitHub Actions, GitHub, CI/CD Pipelines",
+    "Generative & Multimodal AI",
+    "ElevenLabs, Tavus, Text-to-Speech (TTS), Speech-to-Text (STT), Image Generation, Video Generation",
   ],
+
   [
-    "Architecture",
-    "Microservices Architecture, Scalable Applications, Third-Party API Integration, Background Job Processing",
+    "Databases & Search",
+    "PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Elasticsearch, pgvector, Vector Search, Database Management",
   ],
+
   [
-    "Payment Gateways",
-    "Stripe, PayPal, Razorpay, Mollie, Payment Gateway Integration",
+    "Cloud & DevOps",
+    "AWS, Amazon S3, Docker, Docker Compose, Kubernetes, GitLab CI/CD, GitHub Actions, CI/CD Pipelines",
   ],
+
+  ["Version Control", "Git, GitHub, GitLab"],
+
   [
-    "Soft Skills",
-    "Technical Leadership, Cross-Functional Collaboration, Problem-Solving, Systems Architecture, Time Management",
+    "Software Architecture",
+    "Microservices Architecture, Scalable Applications, Third-Party API Integration, Background Job Processing, System Design",
+  ],
+
+  ["Payment Gateway Integration", "Stripe, PayPal, Razorpay, Mollie"],
+
+  [
+    "Professional Skills",
+    "Technical Leadership, Cross-Functional Collaboration, Problem-Solving, Time Management, Technical Communication",
   ],
 ] as const;
 
