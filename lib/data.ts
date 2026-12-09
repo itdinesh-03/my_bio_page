@@ -116,6 +116,8 @@ export const projects: Project[] = [
     slug: "mindbank-ai",
     tag: "AI Digital Twin Platform",
     stack: [
+      "React",
+      "TypeScript",
       "Python",
       "FastAPI",
       "PostgreSQL",
@@ -123,17 +125,24 @@ export const projects: Project[] = [
       "ElevenLabs",
       "Tavus",
       "Stripe",
+      "Redis",
+      "pgvector",
     ],
     points: [
-      "Engineered an AI digital-twin platform integrating OpenAI, ElevenLabs, and Tavus for avatars, voice cloning, and video generation",
-      "Designed a 3-layer knowledge architecture with vector search and contextual retrieval for real-time AI avatar conversations",
-      "Developed organization management and Stripe subscription billing for recurring B2B SaaS workflows",
-      "Built FastAPI backend services with Python and PostgreSQL, integrating 3 external AI capabilities",
+      "Delivered an AI digital twin platform using OpenAI for language and knowledge, ElevenLabs for voice cloning, and Tavus for video avatars.",
+
+      "Enabled real-time voice and video conversations with AI digital twins.",
+
+      "Structured a **3-layer knowledge architecture** (persona, learned knowledge, and documents) with pgvector search and contextual retrieval.",
+
+      "Implemented Stripe subscriptions, minute-credit billing, and organization management for B2B customers.",
+
+      "Built FastAPI backend services with PostgreSQL, integrating **3 external AI providers**.",
     ],
     summary:
-      "An AI-powered Digital Twin platform integrating OpenAI, ElevenLabs, and Tavus for photorealistic avatars, voice cloning, and video generation through a unified conversational interface.",
+      "An AI-powered digital twin platform using OpenAI for language and knowledge, ElevenLabs for voice cloning, and Tavus for video avatars, with real-time voice and video conversations.",
     outcome:
-      "Reduced simulation development time by 25% with real-time avatar conversations, vector-based retrieval, organization management, and Stripe subscription billing.",
+      "Delivered real-time twin conversations, a 3-layer knowledge architecture with pgvector retrieval, B2B organization management, and Stripe subscriptions with minute-credit billing.",
   },
   {
     name: "DocChat AI",

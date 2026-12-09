@@ -108,18 +108,18 @@ export const projects = [
   {
     title: "MindBank AI - AI-Powered Digital Twin Platform",
     bullets: [
-      "Delivered an AI digital twin platform integrating OpenAI, ElevenLabs, and Tavus for avatars and voice cloning.",
+      "Delivered an AI digital twin platform using OpenAI for language and knowledge, ElevenLabs for voice cloning, and Tavus for video avatars.",
 
-      "Enabled real-time AI avatar conversations for digital twin simulations.",
+      "Enabled real-time voice and video conversations with AI digital twins.",
 
-      "Structured a **3-layer knowledge architecture** with vector search and contextual retrieval.",
+      "Structured a **3-layer knowledge architecture** (persona, learned knowledge, and documents) with pgvector search and contextual retrieval.",
 
-      "Implemented Stripe subscription billing and organization management for B2B SaaS customers.",
+      "Implemented Stripe subscriptions, minute-credit billing, and organization management for B2B customers.",
 
-      "Built FastAPI backend services with PostgreSQL, integrating **3 external AI capabilities**.",
+      "Built FastAPI backend services with PostgreSQL and Celery, integrating **3 external AI providers**.",
     ],
     technologies:
-      "Next.js, Python, FastAPI, PostgreSQL, OpenAI, Generative AI, LLMs, Vector Search, RAG, ElevenLabs, Tavus, Stripe, REST APIs",
+      "React, TypeScript, Python, FastAPI, PostgreSQL, pgvector, OpenAI, Generative AI, LLMs, Vector Search, ElevenLabs, Tavus, Stripe, Redis, REST APIs",
   },
   {
     title: "E-Commerce - Multivendor Print-on-Demand Platform",
