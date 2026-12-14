@@ -175,7 +175,7 @@ export const resumeJob = {
 export const resumeEducation = [
   {
     title: "Bachelor of Engineering (BE), Computer Engineering",
-    detail: "Om Engineering College, Junagadh, 2017 - 2021, CGPA: 8.52",
+    detail: "Om Engineering College, Junagadh, 2017 - 2021",
   },
   {
     title: "Higher Secondary Certificate (HSC), Science",

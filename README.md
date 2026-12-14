@@ -67,7 +67,7 @@ Full-stack developer specializing in enterprise e-commerce platforms and fleet m
 
 ## Education
 
-- **B.E. Computer Engineering** — Om Engineering College, Junagadh (CGPA 8.52, 2021)
+- **B.E. Computer Engineering** — Om Engineering College, Junagadh (2017 - 2021)
 
 ## Getting Started
 

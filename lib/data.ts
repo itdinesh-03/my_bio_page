@@ -296,7 +296,7 @@ export const education = [
   [
     "B.E. Computer Engineering",
     "Om Engineering College, Junagadh",
-    "2021 · CGPA 8.52",
+    "2017 - 2021",
   ],
   ["HSC", "Samarth International, Junagadh", "2017"],
   ["SSC", "Shree Maruti Vidhyalay, Chorvad", "2015"],
